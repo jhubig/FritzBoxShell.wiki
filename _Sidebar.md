@@ -1,0 +1,5 @@
+  * [Home](https://github.com/jhubig/FritzBoxShell/wiki/Home)
+  * [Example use cases](https://github.com/jhubig/FritzBoxShell/wiki/Example-use-cases)
+    * [Telegraf](https://github.com/jhubig/FritzBoxShell/wiki/Example-use-cases:-Telegraf)
+  * [Installation, Configuration & First test](https://github.com/jhubig/FritzBoxShell/wiki/Installation,-Configuration-&-First-test)
+  * [Script compatibility](https://github.com/jhubig/FritzBoxShell/wiki/Script-compatibility)
