@@ -1,6 +1,11 @@
+
+***
+
+**Content**
 * [Example use with telegraf](https://github.com/jhubig/FritzBoxShell/wiki/Example-use-cases%3A-Telegraf/_edit#example-use-with-telegraf)
 * Tips & Tricks
   * [Pushing of multiple values to telegraf](https://github.com/jhubig/FritzBoxShell/wiki/Example-use-cases%3A-Telegraf/_edit#pushing-of-multiple-values-to-telegraf)
+  * [Non-integer values](https://github.com/jhubig/FritzBoxShell/wiki/Example-use-cases%3A-Telegraf/_edit#non-integer-values)
 
 ***
 
@@ -79,3 +84,12 @@ And the to_influx.sh looks like this:
 cd "$(dirname "$0")"
 /bin/bash fritzBoxShell.sh IGDWAN STATE | grep Byte | tr '\n' ',' | tr ' ' '=' | sed "s/,$//" | echo "fritz $(cat -)"
 ```
+
+***
+
+### Non-integer values
+#### by [boettner](https://github.com/boettner) - https://github.com/jhubig/FritzBoxShell/issues/9#issuecomment-594841991
+
+You can use `sed -E 's/ ([A-Za-z]+)/ "\1"/'` to surround value with double quotes. For instance:
+
+`/bin/bash /tmp/fritzBoxShell.sh IGDIP STATE | egrep "NewConnectionStatus|NewUptime" | sed -E 's/ ([A-Za-z]+)/ "\1"/' | tr '\n' ',' | tr ' ' '=' | sed "s/,$//" | echo "fritz $(cat -)"`
