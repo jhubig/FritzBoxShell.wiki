@@ -1,3 +1,9 @@
+* [Example use with telegraf](https://github.com/jhubig/FritzBoxShell/wiki/Example-use-cases%3A-Telegraf/_edit#example-use-with-telegraf)
+* Tips & Tricks
+  * [Pushing of multiple values to telegraf](https://github.com/jhubig/FritzBoxShell/wiki/Example-use-cases%3A-Telegraf/_edit#pushing-of-multiple-values-to-telegraf)
+
+***
+
 ### Example Use with Telegraf
 Suppose, you want to visualize the overall Download Rate of your FritzBox: The way to go here is to use the Action IGDWAN with parameter STATE. It gives (for example) this output:
 
@@ -46,3 +52,30 @@ Now for the ugly truth: we can not use the command shown earlier for where it sa
 
 #### Note
 Data with huge absolute values probably dont fit into type `integer` - in this case, `long` is the way to go...
+
+***
+
+### Pushing of multiple values to telegraf
+#### by [mattelacchiato](https://github.com/mattelacchiato) - https://github.com/jhubig/FritzBoxShell/issues/9#issue-569021895
+
+Instead of pushing single values to telegraf, you can push all desired values:
+```bash
+fritzBoxShell.sh IGDWAN STATE | tr '\n' ',' | tr ' ' '=' | sed "s/,$//" | echo "fritz $(cat -)"
+```
+This creates a valid influx string (documented [here](https://docs.influxdata.com/influxdb/v1.7/write_protocols/line_protocol_tutorial/))
+
+In my setup, I also added a grep in the first place to filter only relevant lines.
+
+I've put this into a shell file to circumvent the escape backslashes. My `[[inputs.exec]]` looks like this:
+
+```
+[[inputs.exec]]
+  commands = ["/bin/bash /etc/telegraf/fritzBoxShell/to_influx.sh"]
+  data_format = "influx"
+```
+
+And the to_influx.sh looks like this:
+```bash
+cd "$(dirname "$0")"
+/bin/bash fritzBoxShell.sh IGDWAN STATE | grep Byte | tr '\n' ',' | tr ' ' '=' | sed "s/,$//" | echo "fritz $(cat -)"
+```
