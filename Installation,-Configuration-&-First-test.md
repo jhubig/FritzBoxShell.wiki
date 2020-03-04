@@ -31,3 +31,17 @@ Calling fritzBoxShell.sh using environment variables could look like this:
 ```
 BoxUSER=YourUser BoxPW=YourPassword WebPW=YourPassword ./fritzBoxShell.sh <ACTION> <PARAMETER>
 ```
+
+## Usage
+
+Just start the script and add the action and parameters:
+
+```
+./fritzBoxShell.sh <ACTION> <PARAMETER>
+```
+
+Example (Deactivates the 5Ghz on your FritzBox):
+
+```
+./fritzBoxShell.sh WLAN_5G 0
+```
