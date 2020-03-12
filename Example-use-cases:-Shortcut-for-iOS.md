@@ -13,6 +13,8 @@ Find below a description on how to create one of these shortcuts.
 ## Setup
 
 1. Open the shortcuts app and create a new shortcut
-2. TBC
+2. Click on "Add action"
+3. Search for SSH and select the action
+4. Add your Host, Port, user, password and script to be executed (e.g. TBC)
 
 [ ![iOS_Shortcut_Setup.png](https://github.com/jhubig/FritzBoxShell/blob/master/img/iOS_Shortcut_Setup.png?raw=true "iOS_Shortcut_Setup.png") ](https://github.com/jhubig/FritzBoxShell/blob/master/img/iOS_Shortcut_Setup.png?raw=true)
