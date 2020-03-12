@@ -17,6 +17,6 @@ Find below a description on how to create one of these shortcuts.
 3. Search for SSH and select the action
 4. Add your Host, Port, user, password and script to be executed (e.g. /location/on/your/server/fritzBoxShell.sh WLAN 1)
 5. Define a name and select your preferred icon and click on "Done"
-6. Run your shorctut
+6. Run your shortcut
 
 [ ![iOS_Shortcut_Setup.png](https://github.com/jhubig/FritzBoxShell/blob/master/img/iOS_Shortcut_Setup.png?raw=true "iOS_Shortcut_Setup.png") ](https://github.com/jhubig/FritzBoxShell/blob/master/img/iOS_Shortcut_Setup.png?raw=true)
