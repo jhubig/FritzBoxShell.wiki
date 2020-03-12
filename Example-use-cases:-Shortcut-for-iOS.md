@@ -1,4 +1,4 @@
-<img src="https://github.com/jhubig/FritzBoxShell/blob/master/img/iOS_Shortcuts_TodayWidget.jpeg" align="right" height="450" />
+<a href="https://github.com/jhubig/FritzBoxShell/blob/master/img/iOS_Shortcuts_TodayWidget.jpeg"><img src="https://github.com/jhubig/FritzBoxShell/blob/master/img/iOS_Shortcuts_TodayWidget.jpeg" align="right" height="450" /></a>
 
 ## Today view on iOS devices
 
