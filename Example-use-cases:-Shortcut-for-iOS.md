@@ -15,4 +15,4 @@ Find below a description on how to create one of these shortcuts.
 1. Open the shortcuts app and create a new shortcut
 2. TBC
 
-![iOS_Shortcut_Setup.png](https://github.com/jhubig/FritzBoxShell/blob/master/img/iOS_Shortcut_Setup.png?raw=true "iOS_Shortcut_Setup.png")
+[ ![iOS_Shortcut_Setup.png](https://github.com/jhubig/FritzBoxShell/blob/master/img/iOS_Shortcut_Setup.png?raw=true "iOS_Shortcut_Setup.png") ](https://github.com/jhubig/FritzBoxShell/blob/master/img/iOS_Shortcut_Setup.png?raw=true)
