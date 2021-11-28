@@ -18,6 +18,12 @@ To be able to use the the TR-064 interface, it has to be activated on the Fritz!
 
 In addition, a user needs to be available or created. This user needs to have access to Fritz!Box settings:
 
+***
+
+INFO FOR PASSWORDS: According to https://service.avm.de/help/de/FRITZ-Box-Fon-WLAN-7490/012/hilfe_zeichen_fuer_kennwoerter#:~:text=Kennw%C3%B6rter%20d%C3%BCrfen%20maximal%2032%20Zeichen,und%2063%20Zeichen%20lang%20sein passwords for FritzBox have a maximum of 32 chars. If you exceed that, TR064 commands will fail.
+
+***
+
 ![FritzBox_CreateUser_TR064.png](https://github.com/jhubig/FritzBoxShell/blob/master/img/FritzBox_CreateUser_TR064.png?raw=true "FritzBox_CreateUser_TR064.png")
 
 ## Configuration Script
