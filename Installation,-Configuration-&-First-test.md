@@ -29,7 +29,7 @@ If you choose to use environment variables, you do not need to comment or delete
 Calling fritzBoxShell.sh using environment variables could look like this:
 
 ```
-BoxUSER=YourUser BoxPW=YourPassword WebPW=YourPassword ./fritzBoxShell.sh <ACTION> <PARAMETER>
+BoxUSER=YourUser BoxPW=YourPassword ./fritzBoxShell.sh <ACTION> <PARAMETER>
 ```
 
 ## Usage
