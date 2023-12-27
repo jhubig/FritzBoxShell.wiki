@@ -5,3 +5,4 @@
   * [Installation, Configuration & First test](https://github.com/jhubig/FritzBoxShell/wiki/Installation,-Configuration-&-First-test)
     * [QR Code of WiFi in Terminal](https://github.com/jhubig/FritzBoxShell/wiki/Setup-for-QR-Code)
   * [Script compatibility](https://github.com/jhubig/FritzBoxShell/wiki/Script-compatibility)
+  * [Known issues](https://github.com/jhubig/FritzBoxShell/wiki/Known-issues)
